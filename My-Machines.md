@@ -3,6 +3,8 @@
 
 **Updated Cartesian Style CNC with Endurance 10W+ Laser**: https://openbuilds.com/builds/the-d-r-tigerpaw-trilogy.8729/
 
+***
+
 **Ender 3**
 * Mods:
 > Creality 4.2.7 Mainboard and Raspberry Pi 3B+
@@ -18,11 +20,13 @@
 > 
 > Ikea Lack Enclosure
 
+***
+
 **LD-002H Resin Printer**
 
 **AnyCubic Wash & Cure 2.0**
 
-
+***
 
 **Ebay Prusa i3 Clone**
 > Clone GT2650 mainboard
@@ -32,7 +36,7 @@
 > Inductive sensor
 
 
-
+***
 
 
 **LittleMachineShop Mini Lathe**
