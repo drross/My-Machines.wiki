@@ -39,6 +39,6 @@
 ***
 
 
-**LittleMachineShop Mini Lathe**
+**LittleMachineShop 5100 Mini Lathe**
 
 ![](https://littlemachineshop.com/images/products/480/5100.480.jpg)
