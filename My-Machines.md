@@ -32,7 +32,7 @@
 
 ***
 
-**Ebay Prusa i3 Clone**
+**Ebay Prusa i3 Pro B Clone**
 > Clone GT2650 mainboard
 > 
 > E3D hotend clone
