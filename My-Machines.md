@@ -10,6 +10,8 @@
 > Creality 4.2.7 Mainboard and Raspberry Pi 3B+
 > > Marlin 2.1.x firmware and Octoprint
 > 
+> BLTouch: https://amzn.to/3WEcX3v
+> 
 > Gulf Coast Robotics All Metal Hotend: https://amzn.to/3VKDlHQ
 > 
 > Meanwell LRS-350-24: https://amzn.to/3WEcX3v
