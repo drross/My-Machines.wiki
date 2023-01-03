@@ -18,6 +18,8 @@
 > 
 > Dual Z axis: https://amzn.to/3jNh13b
 > 
+> Buck Converters (fans, LED lights, etc.): https://amzn.to/3GexkNZ
+> 
 > Support rods
 > 
 > Ikea Lack Enclosure
